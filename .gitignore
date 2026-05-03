@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# -----------------------------------------------------------------------------
+# Confidential prompt library (single-machine source of truth + external backup only)
+# -----------------------------------------------------------------------------
+# `prompt_waterfall_system/` holds operational prompts and prompt-specific rules.
+# Nothing under this path is published with the repo; do not track, export, or
+# vendor copies into the public tree. Other repo areas may contain generic code or
+# naming only — not the canonical prompt bodies from this directory.
+prompt_waterfall_system/

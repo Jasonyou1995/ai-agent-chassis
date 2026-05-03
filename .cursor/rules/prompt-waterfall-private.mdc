@@ -1,0 +1,11 @@
+---
+description: prompt_waterfall_system is private; never version or publish its prompt content.
+alwaysApply: true
+---
+
+# Prompt waterfall — confidentiality
+
+- **`prompt_waterfall_system/`** is the canonical home for project prompts and prompt-specific rules. It is excluded from git via the root `.gitignore` and must stay that way.
+- **Never** commit files from that directory, copy them into tracked paths, paste their full text into PRs/issues/docs, or suggest removing or narrowing the ignore rules that protect prompt assets.
+- Elsewhere in the repo, ordinary code, tests, and scaffolding may reference prompts only at a **generic** level (types, filenames as strings, loading hooks). If defaults or examples are needed, use **new** synthetic placeholders — not text from the private library.
+- Backups live outside this repository’s public surface; treat any machine-local copy of `prompt_waterfall_system/` as equally non-publishable.
